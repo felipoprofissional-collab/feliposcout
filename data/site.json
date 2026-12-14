@@ -16,7 +16,62 @@
   "tools": "Play Editor 360° - Vídeos e Tageamento",
   "whatsapp": "83999608220"
  },
- "works": [],
+ "works": [
+  {
+   "sport": "futsal",
+   "date": "",
+   "competition": "Campeonato Paulista de Futsal · Sub-9",
+   "method": "Coleta quantitativa de partida.",
+   "link": "",
+   "featured": true,
+   "draft": false,
+   "id": "sub9-relatorio",
+   "title": "Relatório de scout · Futsal Sub-9",
+   "type": "scout",
+   "team": "Equipe Analisada",
+   "summary": "Capa estatística e resumo executivo da partida: gols, principais indicadores coletivos e destaques do scout individual.",
+   "tags": "scout, coleta quantitativa, futsal de base",
+   "pdfId": "66396a3d8aed49c5bf443e8b50535cf3",
+   "pdfName": "relatorio.pdf",
+   "coverId": "30ec805767a4a78fc339a01984c8bf3b"
+  },
+  {
+   "sport": "futsal",
+   "date": "",
+   "competition": "Campeonato Paulista de Futsal · Sub-9",
+   "method": "Coleta quantitativa de partida.",
+   "link": "",
+   "featured": true,
+   "draft": false,
+   "id": "sub9-coletiva",
+   "title": "Desempenho coletivo · Futsal Sub-9",
+   "type": "coletiva",
+   "team": "Equipe Analisada",
+   "summary": "Construção, circulação, duelos e eficiência; análise das 18 finalizações por desfecho; desempenho defensivo com desarmes, interceptações e recuperações.",
+   "tags": "passes, finalizações, ações defensivas",
+   "pdfId": "f591c6ffb182e2bd4651302818a96601",
+   "pdfName": "coletiva.pdf",
+   "coverId": "511a3ada95e68fa6ce2e45f3b4c71ecb"
+  },
+  {
+   "sport": "futsal",
+   "date": "",
+   "competition": "Campeonato Paulista de Futsal · Sub-9",
+   "method": "Coleta quantitativa de partida.",
+   "link": "",
+   "featured": true,
+   "draft": false,
+   "id": "sub9-individual",
+   "title": "Scout individual · Atleta Analisado",
+   "type": "individual",
+   "team": "Atleta Analisado · Equipe Analisada",
+   "summary": "Números individuais coletados na partida: distribuição por fundamento e participação do atleta no total da equipe.",
+   "tags": "scout individual, futsal de base",
+   "pdfId": "267d5253242c7587e1d7eec06270f0f3",
+   "pdfName": "individual.pdf",
+   "coverId": "3041d164047f7fe0840dfa919e51721d"
+  }
+ ],
  "services": [],
  "edu": [],
  "exp": [
@@ -64,6 +119,12 @@
   }
  ],
  "files": {
-  "5c99bc254bf6cb8b32920454f7d1b620": "files/f1.jpg"
+  "267d5253242c7587e1d7eec06270f0f3": "files/f1.pdf",
+  "3041d164047f7fe0840dfa919e51721d": "files/f2.jpg",
+  "30ec805767a4a78fc339a01984c8bf3b": "files/f3.jpg",
+  "511a3ada95e68fa6ce2e45f3b4c71ecb": "files/f4.jpg",
+  "5c99bc254bf6cb8b32920454f7d1b620": "files/f5.jpg",
+  "66396a3d8aed49c5bf443e8b50535cf3": "files/f6.pdf",
+  "f591c6ffb182e2bd4651302818a96601": "files/f7.pdf"
  }
 }
