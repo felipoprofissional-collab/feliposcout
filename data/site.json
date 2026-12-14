@@ -1,0 +1,69 @@
+{
+ "profile": {
+  "about": "Minha trajetória no esporte começou dentro das quadras e dos campos, como atleta de futsal e futebol, experiência que despertou meu interesse em compreender o jogo além daquilo que acontece durante a partida.\n\nAo longo dessa caminhada, desenvolvi experiências como auxiliar técnico em projeto social e na área de gestão esportiva.\n\nAtualmente, direciono meus estudos e minha formação para a Educação Física e a Análise de Desempenho, buscando aprofundar meus conhecimentos em observação, análise tática, coleta de dados e interpretação de informações esportivas.\n\nHoje trabalho como analista para a empresa Llarena Performance - de Marquinhos Llarena (Grande referência na área)",
+  "availability": "Potencialize sua Performance!",
+  "city": "João Pessoa/PB",
+  "email": "felipo.profissional@gmail.com",
+  "focus": "Ciências do Esporte",
+  "headline": "Análise de desempenho no futebol e no futsal",
+  "instagram": "feliposcout",
+  "linkedin": "",
+  "name": "Felipo | Análise de Desempenho",
+  "objectives": "Meu objetivo é transformar informações em conhecimento útil para contribuir com a evolução de atletas e equipes.",
+  "otherLink": "https://instagram.com/arturfellipo",
+  "photoId": "5c99bc254bf6cb8b32920454f7d1b620",
+  "positioning": "Transformando dados em informações estratégicas para o desenvolvimento esportivo.\n\nAtuação voltada à análise de desempenho no futebol e futsal, com foco na observação, coleta de dados, identificação de padrões e elaboração de relatórios que auxiliam treinadores, atletas e comissões técnicas na compreensão do jogo e na tomada de decisões.",
+  "tools": "Play Editor 360° - Vídeos e Tageamento",
+  "whatsapp": "83999608220"
+ },
+ "works": [],
+ "services": [],
+ "edu": [],
+ "exp": [
+  {
+   "id": "mxn3emt2o7wiq3",
+   "current": true,
+   "desc": "Coleta de dados acerca de jogos do campeonato paulista de futsal A1",
+   "end": "",
+   "kind": "pratica",
+   "link": "",
+   "org": "Llarena Performance",
+   "role": "Analista Quantitativo",
+   "sport": "ambos",
+   "start": "2026-12",
+   "title": "Análise de Equipes (Campeonato Paulista)",
+   "works": []
+  },
+  {
+   "id": "mxn3h8lhh9sa5u",
+   "current": true,
+   "desc": "Fornecimento de dados acerca da equipe e do atleta, com relatórios e gráficos comparativos que facilitam o entendimento da participação do atleta na partida.",
+   "end": "",
+   "kind": "pratica",
+   "link": "",
+   "org": "Undaiá | Empresa de Scout",
+   "role": "Analista de Desempenho",
+   "sport": "ambos",
+   "start": "2026-12",
+   "title": "Scout Individual de Atletas",
+   "works": []
+  },
+  {
+   "id": "mxn3kkhrmfu3do",
+   "current": false,
+   "desc": "Auxílio de atleta na identificação de erros comuns e formulação de um plano de desenvolvimento individual para corrigir.",
+   "end": "2026-09",
+   "kind": "trabalho",
+   "link": "",
+   "org": "",
+   "role": "Treinador",
+   "sport": "ambos",
+   "start": "2025-03",
+   "title": "Plano de Desenvolvimento | Atleta",
+   "works": []
+  }
+ ],
+ "files": {
+  "5c99bc254bf6cb8b32920454f7d1b620": "files/f1.jpg"
+ }
+}

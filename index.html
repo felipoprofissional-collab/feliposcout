@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felipo | Performance Analysis</title>
+<meta name="claude:search" content="Portfólio profissional e vitrine de serviços de análise de desempenho em futebol e futsal. Visitantes navegam por abas (sobre, portfólio de relatórios em PDF, serviços, experiência) e enviam interesse pelo formulário de contato. Visual escuro grafite com detalhes em verde e um campo tático ilustrado. Funciona como site pessoal, currículo esportivo e marketplace de serviços.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="Início">
+      <span class="mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#06140c" stroke-width="2.6" stroke-linecap="round"><path d="M4 18l5-6 4 3 7-9"/></svg></span>
+      <b id="brandName">FELIPO</b><i>|</i><span>PERFORMANCE ANALYSIS</span>
+    </a>
+    <nav class="tabs main" aria-label="Seções"></nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Modalidade">
+        <button type="button" data-sport="all" aria-pressed="true">Todos</button>
+        <button type="button" data-sport="futebol" aria-pressed="false">Futebol</button>
+        <button type="button" data-sport="futsal" aria-pressed="false">Futsal</button>
+      </div>
+      <button type="button" class="icon-btn edit-toggle hide" id="editToggle" aria-pressed="false" title="Modo edição" aria-label="Modo edição"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></button>
+    </div>
+  </div>
+  <div class="subbar"><div class="wrap"><nav class="tabs scroll" aria-label="Seções"></nav></div></div>
+  <div class="editbar hide" id="editBar"><div class="wrap"><span id="editBarTxt">Modo edição ativo: os visitantes não veem estes controles.</span><span class="row-act"><button class="btn sm" type="button" data-act="profile">Editar perfil e contatos</button><button class="btn sm" type="button" data-act="leads">Contatos recebidos <span id="leadCount"></span></button></span></div></div>
+</header>
+
+<main>
+  <section class="view" id="v-home" data-view="home">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="kicker"><span class="dot"></span><span id="hAvail">Análise de desempenho · Futebol e Futsal</span></div>
+          <h1 id="hName">Felipo<em id="hHeadline">Analista de desempenho</em></h1>
+          <p class="intro" id="hPos">Leitura de jogo com dados e vídeo para apoiar decisões de comissões técnicas.</p>
+          <div class="cta">
+            <a class="btn pri" href="#portfolio">Ver portfólio</a>
+            <a class="btn" href="#servicos">Serviços de análise</a>
+            <a class="btn ghost" href="#contato">Entrar em contato</a>
+          </div>
+        </div>
+        <div class="pitch" id="heroPitch" role="img" aria-label="Ilustração de um campo com linhas de análise tática"></div>
+      </div>
+      <div class="shortcuts" id="shortcuts"></div>
+    </div>
+    <div class="band" id="featBand">
+      <div class="wrap">
+        <div class="head"><div><h2>Trabalhos em destaque</h2></div><a class="btn sm" href="#portfolio">Ver todos</a></div>
+        <div class="featured" id="featured"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="v-sobre" data-view="sobre">
+    <div class="wrap">
+      <div class="head"><div><h2>Sobre</h2><p>Trajetória, objetivos e forma de trabalhar.</p></div><button class="btn sm owner hide" type="button" data-act="profile">Editar esta seção</button></div>
+      <div class="about">
+        <div class="photo" id="photo"><span class="mono" id="mono">F</span></div>
+        <div>
+          <div class="txt" id="aboutTxt"></div>
+          <div class="facts" id="facts"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="v-portfolio" data-view="portfolio">
+    <div class="wrap">
+      <div class="head"><div><h2>Portfólio</h2><p>Relatórios de scout, análises individuais e coletivas, estudos de partida e de adversários. Abra os documentos direto no visualizador.</p></div><button class="btn pri owner hide" type="button" data-act="addWork">+ Adicionar trabalho</button></div>
+      <div class="pf-tools">
+        <div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar por título, equipe, competição…" aria-label="Buscar trabalhos"></div>
+        <div class="chips scroll" id="typeChips"></div>
+      </div>
+      <div class="grid" id="works"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-servicos" data-view="servicos">
+    <div class="wrap">
+      <div class="head"><div><h2>Serviços</h2><p>Modalidades de análise disponíveis para clubes, treinadores, comissões técnicas e atletas.</p></div><button class="btn pri owner hide" type="button" data-act="addService">+ Adicionar serviço</button></div>
+      <div class="svc" id="services"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-experiencia" data-view="experiencia">
+    <div class="wrap">
+      <div class="head"><div><h2>Experiência</h2><p>Projetos, experiências práticas e trabalhos realizados.</p></div><button class="btn pri owner hide" type="button" data-act="addExp">+ Adicionar experiência</button></div>
+      <div class="tl" id="exp"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-contato" data-view="contato">
+    <div class="wrap">
+      <div class="head"><div><h2>Contato</h2><p>Conte o que você precisa. Respondo pelo canal que você indicar.</p></div><button class="btn sm owner hide" type="button" data-act="profile">Editar canais</button></div>
+      <div class="contact">
+        <div>
+          <div class="channels" id="channels"></div>
+        </div>
+        <form class="card" id="contactForm" novalidate>
+          <h3 style="margin-bottom:16px">Formulário de interesse</h3>
+          <div class="grid2">
+            <label class="f">Nome *<input class="i" name="nome" required autocomplete="name"></label>
+            <label class="f">Clube ou instituição<input class="i" name="clube" autocomplete="organization"></label>
+            <label class="f">Função<select class="i" name="funcao"><option value="">Selecione</option><option>Treinador(a)</option><option>Comissão técnica</option><option>Diretoria / Coordenação</option><option>Analista de desempenho</option><option>Atleta</option><option>Empresário(a) / Agente</option><option>Outro</option></select></label>
+            <label class="f">Modalidade<select class="i" name="modalidade"><option value="">Selecione</option><option>Futebol</option><option>Futsal</option><option>Futebol e futsal</option></select></label>
+            <label class="f">E-mail<input class="i" name="email" type="email" autocomplete="email"></label>
+            <label class="f">WhatsApp / telefone<input class="i" name="telefone" type="tel" autocomplete="tel"></label>
+            <label class="f full">Serviço de interesse<select class="i" name="servico" id="svcSelect"><option value="">Selecione</option></select></label>
+            <label class="f full">Mensagem *<textarea class="i" name="mensagem" required placeholder="Ex.: categoria, competição, prazo, tipo de entrega esperada…"></textarea></label>
+          </div>
+          <p class="hint" style="margin-top:10px">Informe ao menos um e-mail ou telefone para retorno. Seus dados são usados apenas para responder a este contato.</p>
+          <div class="formfoot"><button class="btn pri" type="submit">Enviar interesse</button></div>
+          <div id="formResult"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span id="footName">Felipo | Performance Analysis</span><span class="status" id="status">Carregando…</span></div></footer>
+
+<div id="modalRoot"></div>
+<script src="vendor/pdf.min.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
